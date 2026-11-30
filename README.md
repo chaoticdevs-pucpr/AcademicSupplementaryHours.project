@@ -9,7 +9,7 @@ O **Academic Supplementary Hours (A.S.H.)** é um sistema integrado criado para 
 Atualmente, o sistema adota como referência as regras da PUCPR e inclui como diferencial o cálculo automático de horas com base no manual vigente de cada curso. A implementação principal foi desenvolvida em PHP, HTML, CSS e JavaScript, com banco de dados relacional definido em SQL e execução validada via XAMPP.
 
 > [!NOTE]
-> O projeto está em evolução contínua ao longo do curso, podendo passar por ajustes estruturais conforme novas etapas são concluídas.
+> O projeto está em evolução contínua ao longo do curso, podendo passar por ajustes conforme novas etapas são concluídas.
 
 ## Arquitetura do Repositório
 
