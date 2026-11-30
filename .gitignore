@@ -18,3 +18,17 @@ vendor/
 # Java/Maven build outputs
 target/
 *.class
+
+# Astah lock and backup files
+*.asta.lock
+*.png.bak
+
+# Robot Framework outputs and screenshots
+experiments/robotTestes/**/log.html
+experiments/robotTestes/**/report.html
+experiments/robotTestes/**/output.xml
+experiments/robotTestes/**/selenium-screenshot-*.png
+
+# Local JPA library JARs (managed via Maven pom.xml)
+experiments/projeto-jpa/lib/*.jar
+tests/projeto-jpa/lib/*.jar
